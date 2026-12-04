@@ -92,6 +92,8 @@ return (
 
 [Deploy Editor with Vercel](https://vercel.com/new/clone?repository-url=https://github.com/gcui-art/markdown-to-image&root-directory=example&project-name=markdown-to-image&repository-name=markdown-to-image)
 
+[Deploy Editor with ZopDay](https://zop.dev/zopday/app/deploy?repo=https://github.com/gcui-art/markdown-to-image&name=markdown-to-image&port=3000&path=example&utm_source=github&utm_medium=one_click&utm_content=markdown-to-image)
+
 ## Contributing
 
 There are four ways you can support this project:
